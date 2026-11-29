@@ -1,0 +1,19 @@
+FINAL TEST ANALYSIS
+All saved metrics and transition counts independently recomputed from prediction files.
+Means and sample standard deviations across three seeds; percentages or percentage-point differences.
+No training, selection or threshold changes.
+
+bert unweighted: macro_f1 48.68 ± 2.78, hate_precision 47.12 ± 0.92, hate_recall 96.27 ± 1.42, false_positive_rate 78.79 ± 4.03, average_precision 45.75 ± 2.34
+bert weighted: macro_f1 48.41 ± 3.99, hate_precision 47.07 ± 1.46, hate_recall 96.43 ± 0.95, false_positive_rate 79.14 ± 5.19, average_precision 45.39 ± 0.38
+bert oversampling: macro_f1 50.06 ± 3.03, hate_precision 47.53 ± 1.18, hate_recall 95.10 ± 1.74, false_positive_rate 76.58 ± 4.37, average_precision 45.77 ± 1.96
+hatebert unweighted: macro_f1 50.62 ± 1.77, hate_precision 47.83 ± 0.84, hate_recall 96.01 ± 1.00, false_positive_rate 76.33 ± 1.84, average_precision 49.63 ± 3.49
+hatebert weighted: macro_f1 50.87 ± 3.40, hate_precision 47.96 ± 1.50, hate_recall 95.93 ± 0.56, false_positive_rate 75.92 ± 4.22, average_precision 50.46 ± 3.62
+hatebert oversampling: macro_f1 50.84 ± 3.82, hate_precision 48.03 ± 1.38, hate_recall 96.22 ± 1.74, false_positive_rate 76.00 ± 5.56, average_precision 48.59 ± 4.32
+
+ROBUSTNESS (tuned):
+bert oversampling: ΔF1 +1.01 ± 0.94 pp
+bert unweighted: ΔF1 +1.13 ± 0.67 pp
+bert weighted: ΔF1 -0.87 ± 1.20 pp
+hatebert oversampling: ΔF1 -0.96 ± 1.67 pp
+hatebert unweighted: ΔF1 -0.25 ± 0.80 pp
+hatebert weighted: ΔF1 +0.00 ± 0.70 pp
