@@ -1,0 +1,401 @@
+example_id,final_decision,exclusion_reason,adjudication_notes
+test_1977,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2703,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0766,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0135,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0647,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2166,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0168,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1253,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1449,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1822,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0480,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0737,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0108,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0200,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0577,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0053,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2731,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1804,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1131,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0754,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2423,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2829,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0402,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0080,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1566,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0658,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0090,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2614,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1145,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1234,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1904,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0762,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0420,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0155,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1639,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1264,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1360,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1784,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1914,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2845,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1980,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1654,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1082,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1902,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2140,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0989,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2577,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0727,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0855,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0241,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2292,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1447,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2374,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2164,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2061,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2557,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0755,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1227,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1434,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2358,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0575,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1937,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0584,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2386,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1132,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2255,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1054,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0758,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0332,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0809,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1369,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2364,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1797,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2299,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1527,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1262,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1231,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2620,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1042,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1773,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0296,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0897,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0964,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2749,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2789,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0961,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2799,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1842,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1043,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0635,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2229,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1327,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0358,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0048,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1724,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2190,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0566,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2676,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2389,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2018,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2491,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1754,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0131,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0723,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1137,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1323,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0560,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0173,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2227,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2923,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2291,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2774,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1666,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0945,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2747,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0769,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1538,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0686,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0347,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2726,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2806,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2744,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1900,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2688,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0051,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2828,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1676,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2928,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0429,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1289,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1714,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0557,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1482,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2007,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2417,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2647,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0802,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1950,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2562,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2024,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0680,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2689,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1592,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0878,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1795,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2001,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2019,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2795,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0637,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2447,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1020,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0510,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1344,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1438,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1517,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2574,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1143,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1664,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2289,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2462,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1336,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0359,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0404,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1288,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0852,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0700,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0805,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2884,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0508,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0811,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0390,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0582,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_1763,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0054,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1199,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0030,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0099,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2641,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2129,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2354,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2600,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2807,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1711,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2342,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1200,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2957,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1816,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1305,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1222,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0491,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1195,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_2182,accept,,Eldar and Lucas jointly reviewed in person and agreed with the AI-proposed substitution; reported by Eldar on 2026-11-29.
+test_0535,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2058,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1357,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2786,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_0213,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1040,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_1033,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2551,reject,No suitable one-word synonym substitution identified under the protocol.,Eldar and Lucas agreed to exclude this unmodified candidate; confirmed by Eldar on 2026-11-29.
+test_2936,,,
+test_1169,,,
+test_2131,,,
+test_2466,,,
+test_1214,,,
+test_0072,,,
+test_2436,,,
+test_1348,,,
+test_2242,,,
+test_0149,,,
+test_1780,,,
+test_1917,,,
+test_2156,,,
+test_1180,,,
+test_1752,,,
+test_1315,,,
+test_1037,,,
+test_1068,,,
+test_0620,,,
+test_0744,,,
+test_0344,,,
+test_1149,,,
+test_1575,,,
+test_2437,,,
+test_0512,,,
+test_1954,,,
+test_0841,,,
+test_0601,,,
+test_0283,,,
+test_1159,,,
+test_2639,,,
+test_1185,,,
+test_1722,,,
+test_1410,,,
+test_0013,,,
+test_0631,,,
+test_0548,,,
+test_0277,,,
+test_0475,,,
+test_2909,,,
+test_1682,,,
+test_2530,,,
+test_2326,,,
+test_2779,,,
+test_0942,,,
+test_1835,,,
+test_2081,,,
+test_1624,,,
+test_0436,,,
+test_2346,,,
+test_0568,,,
+test_0045,,,
+test_2464,,,
+test_0294,,,
+test_0479,,,
+test_1581,,,
+test_1237,,,
+test_2549,,,
+test_0891,,,
+test_2950,,,
+test_1817,,,
+test_1552,,,
+test_1671,,,
+test_0980,,,
+test_1879,,,
+test_0858,,,
+test_1383,,,
+test_1786,,,
+test_2469,,,
+test_2127,,,
+test_0073,,,
+test_0569,,,
+test_1768,,,
+test_2724,,,
+test_2914,,,
+test_2454,,,
+test_1943,,,
+test_0554,,,
+test_1787,,,
+test_0926,,,
+test_2842,,,
+test_2849,,,
+test_2230,,,
+test_1249,,,
+test_2196,,,
+test_1188,,,
+test_2267,,,
+test_2727,,,
+test_1332,,,
+test_2509,,,
+test_1890,,,
+test_2960,,,
+test_1838,,,
+test_2321,,,
+test_1636,,,
+test_1924,,,
+test_0460,,,
+test_0669,,,
+test_0733,,,
+test_0243,,,
+test_0272,,,
+test_1928,,,
+test_2670,,,
+test_2924,,,
+test_2067,,,
+test_0692,,,
+test_2157,,,
+test_0656,,,
+test_0710,,,
+test_1801,,,
+test_0973,,,
+test_0398,,,
+test_2770,,,
+test_1957,,,
+test_1721,,,
+test_2274,,,
+test_2248,,,
+test_0660,,,
+test_1755,,,
+test_2616,,,
+test_1608,,,
+test_0810,,,
+test_1433,,,
+test_2425,,,
+test_2927,,,
+test_0616,,,
+test_1918,,,
+test_1268,,,
+test_2479,,,
+test_0848,,,
+test_0876,,,
+test_0425,,,
+test_2597,,,
+test_2355,,,
+test_2077,,,
+test_0644,,,
+test_0212,,,
+test_1370,,,
+test_2827,,,
+test_1984,,,
+test_2277,,,
+test_1183,,,
+test_0349,,,
+test_1599,,,
+test_0304,,,
+test_1559,,,
+test_2534,,,
+test_1395,,,
+test_0139,,,
+test_0372,,,
+test_0898,,,
+test_0098,,,
+test_1558,,,
+test_0205,,,
+test_2214,,,
+test_1118,,,
+test_0284,,,
+test_1652,,,
+test_0224,,,
+test_1744,,,
+test_1865,,,
+test_0645,,,
+test_0699,,,
+test_2197,,,
+test_1761,,,
+test_1108,,,
+test_0003,,,
+test_2482,,,
+test_0970,,,
+test_0866,,,
+test_0853,,,
+test_2225,,,
+test_1412,,,
+test_1272,,,
+test_0268,,,
+test_2155,,,
+test_0437,,,
+test_2781,,,
+test_1239,,,
+test_1154,,,
+test_2366,,,
+test_2315,,,
+test_0095,,,
+test_1969,,,
+test_2860,,,
+test_0028,,,
+test_0424,,,
+test_1751,,,
+test_0023,,,
+test_2046,,,
+test_1178,,,
+test_2678,,,
+test_1092,,,
+test_2283,,,
+test_1153,,,
+test_1294,,,
+test_0666,,,
+test_2290,,,
+test_0055,,,
+test_0064,,,
