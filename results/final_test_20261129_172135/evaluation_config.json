@@ -1,0 +1,217 @@
+{
+  "smoke": false,
+  "split": "test",
+  "input_hashes": {
+    "pair_manifest": "769d8d67ec96a83f05123d7929689d3766e772c5ac55bbb0bc7e725a74204998",
+    "configurations": "2403acc34c419110d273c8fdd0641a338145f0f7556eb7b63bd70d1687add31c"
+  },
+  "runs": [
+    {
+      "model": "bert",
+      "strategy": "oversampling",
+      "seed": 123,
+      "run": "bert_oversampling_seed123_20261020_192429",
+      "selected_epoch": 1,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.538,
+      "max_length": 128,
+      "checkpoint": "checkpoints/bert_oversampling_seed123_20261020_192429/best"
+    },
+    {
+      "model": "bert",
+      "strategy": "oversampling",
+      "seed": 42,
+      "run": "bert_oversampling_seed42_20261020_180042",
+      "selected_epoch": 3,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.394,
+      "max_length": 128,
+      "checkpoint": "checkpoints/bert_oversampling_seed42_20261020_180042/best"
+    },
+    {
+      "model": "bert",
+      "strategy": "oversampling",
+      "seed": 999,
+      "run": "bert_oversampling_seed999_20261020_203100",
+      "selected_epoch": 2,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.608,
+      "max_length": 128,
+      "checkpoint": "checkpoints/bert_oversampling_seed999_20261020_203100/best"
+    },
+    {
+      "model": "bert",
+      "strategy": "unweighted",
+      "seed": 123,
+      "run": "bert_unweighted_seed123_20261019_175058",
+      "selected_epoch": 3,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.33,
+      "max_length": 128,
+      "checkpoint": "checkpoints/bert_unweighted_seed123_20261019_175058/best"
+    },
+    {
+      "model": "bert",
+      "strategy": "unweighted",
+      "seed": 42,
+      "run": "bert_unweighted_seed42_20261019_154628",
+      "selected_epoch": 2,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.5750000000000001,
+      "max_length": 128,
+      "checkpoint": "checkpoints/bert_unweighted_seed42_20261019_154628/best"
+    },
+    {
+      "model": "bert",
+      "strategy": "unweighted",
+      "seed": 999,
+      "run": "bert_unweighted_seed999_20261019_200840",
+      "selected_epoch": 3,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.354,
+      "max_length": 128,
+      "checkpoint": "checkpoints/bert_unweighted_seed999_20261019_200840/best"
+    },
+    {
+      "model": "bert",
+      "strategy": "weighted",
+      "seed": 123,
+      "run": "bert_weighted_seed123_20261020_155842",
+      "selected_epoch": 1,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.584,
+      "max_length": 128,
+      "checkpoint": "checkpoints/bert_weighted_seed123_20261020_155842/best"
+    },
+    {
+      "model": "bert",
+      "strategy": "weighted",
+      "seed": 42,
+      "run": "bert_weighted_seed42_20261020_150007",
+      "selected_epoch": 3,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.356,
+      "max_length": 128,
+      "checkpoint": "checkpoints/bert_weighted_seed42_20261020_150007/best"
+    },
+    {
+      "model": "bert",
+      "strategy": "weighted",
+      "seed": 999,
+      "run": "bert_weighted_seed999_20261020_170024",
+      "selected_epoch": 2,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.727,
+      "max_length": 128,
+      "checkpoint": "checkpoints/bert_weighted_seed999_20261020_170024/best"
+    },
+    {
+      "model": "hatebert",
+      "strategy": "oversampling",
+      "seed": 123,
+      "run": "hatebert_oversampling_seed123_20261022_084435",
+      "selected_epoch": 1,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.488,
+      "max_length": 128,
+      "checkpoint": "checkpoints/hatebert_oversampling_seed123_20261022_084435/best"
+    },
+    {
+      "model": "hatebert",
+      "strategy": "oversampling",
+      "seed": 42,
+      "run": "hatebert_oversampling_seed42_20261021_233446",
+      "selected_epoch": 3,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.739,
+      "max_length": 128,
+      "checkpoint": "checkpoints/hatebert_oversampling_seed42_20261021_233446/best"
+    },
+    {
+      "model": "hatebert",
+      "strategy": "oversampling",
+      "seed": 999,
+      "run": "hatebert_oversampling_seed999_20261022_150421",
+      "selected_epoch": 3,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.156,
+      "max_length": 128,
+      "checkpoint": "checkpoints/hatebert_oversampling_seed999_20261022_150421/best"
+    },
+    {
+      "model": "hatebert",
+      "strategy": "unweighted",
+      "seed": 123,
+      "run": "hatebert_unweighted_seed123_20261021_182657",
+      "selected_epoch": 1,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.467,
+      "max_length": 128,
+      "checkpoint": "checkpoints/hatebert_unweighted_seed123_20261021_182657/best"
+    },
+    {
+      "model": "hatebert",
+      "strategy": "unweighted",
+      "seed": 42,
+      "run": "hatebert_unweighted_seed42_20261021_144310",
+      "selected_epoch": 3,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.371,
+      "max_length": 128,
+      "checkpoint": "checkpoints/hatebert_unweighted_seed42_20261021_144310/best"
+    },
+    {
+      "model": "hatebert",
+      "strategy": "unweighted",
+      "seed": 999,
+      "run": "hatebert_unweighted_seed999_20261021_195439",
+      "selected_epoch": 2,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.5650000000000001,
+      "max_length": 128,
+      "checkpoint": "checkpoints/hatebert_unweighted_seed999_20261021_195439/best"
+    },
+    {
+      "model": "hatebert",
+      "strategy": "weighted",
+      "seed": 123,
+      "run": "hatebert_weighted_seed123_20261021_214429",
+      "selected_epoch": 1,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.511,
+      "max_length": 128,
+      "checkpoint": "checkpoints/hatebert_weighted_seed123_20261021_214429/best"
+    },
+    {
+      "model": "hatebert",
+      "strategy": "weighted",
+      "seed": 42,
+      "run": "hatebert_weighted_seed42_20261021_205007",
+      "selected_epoch": 3,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.28,
+      "max_length": 128,
+      "checkpoint": "checkpoints/hatebert_weighted_seed42_20261021_205007/best"
+    },
+    {
+      "model": "hatebert",
+      "strategy": "weighted",
+      "seed": 999,
+      "run": "hatebert_weighted_seed999_20261021_223756",
+      "selected_epoch": 2,
+      "default_threshold": 0.5,
+      "tuned_threshold": 0.752,
+      "max_length": 128,
+      "checkpoint": "checkpoints/hatebert_weighted_seed999_20261021_223756/best"
+    }
+  ],
+  "device": "mps",
+  "batch_size": 1,
+  "max_length": 128,
+  "attention": "eager",
+  "torch_version": "2.14.1",
+  "transformers_version": "5.20.2",
+  "script_sha256": "86807f65a7aadcf4b69b8be8521ce782fa3f5e934f92996c0bd84fe88a1c1845",
+  "helper_sha256": "0efbb9c1e8012e696adfd062c68968a2b90f1a909cef20f68f422cb81a9c3fb8",
+  "threshold_rule": "frozen default and validation-tuned; no retuning"
+}
