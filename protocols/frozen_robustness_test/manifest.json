@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "split": "test",
+  "dataset": "cardiffnlp/tweet_eval",
+  "configuration": "hate",
+  "test_sha256": "c67de21305640a02ff618e13c9fde8b679da6de62cc8fe2504e70e56da5e92bc",
+  "accepted_pairs": 200,
+  "reviewed_candidates": 628,
+  "rejected_candidates": 428,
+  "classes": {
+    "0": {
+      "accepted": 100,
+      "reviewed": 261,
+      "rejected": 161,
+      "final_rank": 261
+    },
+    "1": {
+      "accepted": 100,
+      "reviewed": 367,
+      "rejected": 267,
+      "final_rank": 367
+    }
+  },
+  "models": 18,
+  "source_sha256": {
+    "results/robustness_test_annotations/batch5/edits_batch5_proposed.csv": "8e95eb5b0b9ab3c4f0c71835d275e2872975b1a8649ccb2f05e08a37de727db2",
+    "results/robustness_test_annotations/batch5/decisions_batch5_completed.csv": "5a4a6c9f1e88234724821589efc0b40ff4041debf983e2e9c2a89056ea37942e",
+    "results/robustness_test_annotations/candidate_order.csv": "2c15c774c0d680907ba0e5d96630f8ca9f8ab8f4b9c718775fe1bbdbdc684013",
+    "results/robustness_test_annotations/manifest.json": "ab32b210b6de0e3cfed1993b72968cac6a89622cb2606a0ef395da4038f13cdd",
+    "protocols/final_evaluation/evaluation_protocol.txt": "a3b3d5897fb56c7a93e5472d42c7a22fe33383cb21e6382b7bba730978feca76",
+    "protocols/final_evaluation/frozen_configurations.json": "2403acc34c419110d273c8fdd0641a338145f0f7556eb7b63bd70d1687add31c"
+  },
+  "output_sha256": {
+    "accepted_pairs.csv": "1792d5d85ed09bc2ed9d0f00c666e2b271765b06951a0bba162bcfc05071623e",
+    "reviewed_decisions.csv": "5a4a6c9f1e88234724821589efc0b40ff4041debf983e2e9c2a89056ea37942e",
+    "reviewed_edits.csv": "8e95eb5b0b9ab3c4f0c71835d275e2872975b1a8649ccb2f05e08a37de727db2"
+  },
+  "review": "AI-assisted proposals, joint consensus review reported by Eldar for Eldar and Lucas; not independent annotation",
+  "validation": "Exact original fields, single-word edits, whitespace, mentions, hashtags and double-quoted spans checked mechanically; semantic equivalence and supplied-label validity rely on human consensus.",
+  "test_inference_performed_by_this_script": false
+}
