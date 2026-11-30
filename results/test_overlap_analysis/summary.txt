@@ -1,0 +1,19 @@
+Post-hoc supplementary analysis prompted by the generalization audit. Exact raw text equality only: no normalization or fuzzy matching. The official full-test results remain primary. No checkpoints or thresholds were changed. Subset results have different class composition and do not isolate a causal overlap effect. All 36 full-test metric rows reproduce the original evaluation within 1e-10.
+
+{
+  "test_examples": 2970,
+  "overlap_test_rows": 233,
+  "overlap_unique_texts": 232,
+  "overlap_non_hate": 96,
+  "overlap_hate": 137,
+  "overlap_with_opposite_training_label": 91,
+  "remaining_test_rows": 2737
+}
+
+Tuned macro-F1: full test -> excluding train overlap (mean %, three seeds)
+bert unweighted: 48.68 -> 48.62
+bert weighted: 48.41 -> 48.37
+bert oversampling: 50.06 -> 50.16
+hatebert unweighted: 50.62 -> 50.72
+hatebert weighted: 50.87 -> 50.95
+hatebert oversampling: 50.84 -> 50.95
