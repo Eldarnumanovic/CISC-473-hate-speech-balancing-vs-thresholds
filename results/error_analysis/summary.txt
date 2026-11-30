@@ -1,0 +1,14 @@
+ERROR ANALYSIS OF FROZEN PREDICTIONS
+
+Descriptive, post-hoc analysis. Primary models and thresholds are unchanged.
+Consensus counts describe 18 correlated model runs, not 18 independent annotators.
+Review examples: first 20 per label ranked by error count, with test index breaking ties.
+Human review categories are intentionally blank; model errors are relative to dataset labels.
+All class-specific transition counts match the original evaluation.
+
+Label 0: 854 of 1718 examples misclassified by all 18 tuned configurations.
+Label 1: 1 of 1252 examples misclassified by all 18 tuned configurations.
+
+Tuned prediction flips: 50 run-example events affecting 31 unique paired examples.
+Label 0: 34 flip events; 17 correct-to-incorrect; 17 incorrect-to-correct.
+Label 1: 16 flip events; 8 correct-to-incorrect; 8 incorrect-to-correct.
