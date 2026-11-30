@@ -1,0 +1,10 @@
+error_type,category,count_in_selected_sample
+false_negative,exclusionary_rhetoric,9
+false_negative,informal_or_affiliative_profanity,2
+false_negative,interpersonal_profanity,3
+false_negative,political_discussion,1
+false_negative,reported_or_quoted_abuse,5
+false_positive,exclusionary_rhetoric,3
+false_positive,informal_or_affiliative_profanity,1
+false_positive,interpersonal_profanity,7
+false_positive,political_discussion,9

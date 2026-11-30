@@ -1,0 +1,19 @@
+QUALITATIVE ERROR REVIEW — AI-AUTHORED, NOT HUMAN-ADJUDICATED
+
+Scope and sampling
+This is a post-hoc descriptive review of 40 test examples: 20 per gold class, ranked by the number of errors across 18 frozen, validation-tuned configurations, with test index breaking ties. All 20 selected false positives were errors in all 18 runs. The false negatives were errors in 11–18 runs. This deliberate selection of difficult examples, including an index-based tie break, is not representative of overall error-category prevalence. Configurations share data and architectures and are not independent human judgments.
+
+Findings supported by the selected text
+1. Political and immigration discussion occurs among false positives. Nine of the 20 selected false positives were assigned the descriptive category political_discussion. Examples 15 and 25 praise appointments or television speakers while appending a wall hashtag; example 35 discusses wall funding. These cases are compatible with excessive sensitivity to topical cues, but this review does not establish what tokens caused predictions. No attribution or controlled hashtag intervention was performed.
+2. Profanity is not equivalent to the dataset's hate label. Seven selected false positives involve interpersonal profanity; one involves informal or affiliative profanity. Conversely, the false-negative sample contains direct insults, apparent banter, and quotation. The same kinds of lexical cues appear on both sides of the benchmark's label boundary.
+3. Attribution and missing context complicate interpretation. Five selected false negatives involve reported or quoted abuse. Example 2457 reports insults received by the speaker; examples 1311 and 1622 quote similar violent lyrics in commentary. These are errors relative to gold labels; they do not independently prove that the model's reading is unreasonable or that the label is wrong.
+4. Group-directed or exclusionary rhetoric is also missed. Nine selected false negatives contain exclusionary rhetoric, including broad criminality allegations, implicit expulsion targets, and derogatory refugee compounds. Three selected false positives also contain exclusionary rhetoric despite non-hate gold labels. Task scope, target group, context, and annotation decisions may matter. No labels have been revised, and this review does not adjudicate annotation correctness.
+
+Lexical perturbation cases
+unique_tuned_flip_cases.csv consolidates all 31 distinct paired examples with at least one tuned prediction flip. The 50 run-example flips include 25 correct-to-incorrect and 25 incorrect-to-correct events. Equal pooled totals can conceal model-, class-, and seed-specific differences; use the existing class_transition_counts.csv and per-strategy summaries for those comparisons.
+In example test_1348, OBTAINED -> ACQUIRED repairs two predictions on a museum-artifact post containing a send-them-home hashtag. This illustrates why the referent of a phrase matters, but does not prove the model misread that referent.
+In test_1477, kids -> children repairs one prediction and breaks two, showing different responses to the same substitution across configurations.
+In test_1971, believes -> thinks introduces four errors. In test_2231, lorry -> truck introduces three errors. These are illustrative observed changes, not a representative sample of perturbation severity.
+
+How to use these files
+ai_error_review.csv records the assistant's proposed categories and notes for all 40 selected examples. human_review_status is explicitly not reviewed. Eldar and Lucas may review or revise these notes in a separate human-reviewed file; do not attribute these judgments to them until they do so. The original error_review_template.csv and all frozen annotations remain unchanged. Category counts describe this selected sample only. Dataset labels remain the reference for every metric. These observations must not be used to retune models on the held-out test set.

@@ -1,0 +1,7 @@
+{
+  "author": "AI assistant",
+  "human_reviewed": false,
+  "gold_labels_changed": false,
+  "source_sha256": "0de85f202d06147b0fcf8607b230ac7b8fb9e9b3680e4e926c5296186be78baa",
+  "sampling": "20 errors per gold class, descending number of tuned runs with errors, test-index tie break; not random or representative"
+}
